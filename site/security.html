@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Security | LewisCloud</title>
+<meta name="description" content="What we can and cannot see in your AWS account, how we protect it and what we do if something goes wrong.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101114">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a href="index.html" aria-label="LewisCloud home"><img src="logo.svg" alt="LewisCloud" width="183" height="26"></a>
+  <button id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  <nav id="nav" aria-label="Main"><a href="new-to-the-cloud.html">New to the cloud</a><a href="aws-security-check.html">AWS Security Check</a><a href="services.html">Services</a><a href="security.html" aria-current=page>Security</a><a href="questions.html">Questions</a><a href="privacy.html" class=m>Privacy</a><a href="contact.html" class=btn>Contact us</a></nav>
+</header>
+<main id="main" tabindex="-1">
+<section class="band">
+  <h1 class="t">How we keep you and your data safe</h1>
+  <p class="lead">For an AWS Security Check, you give us a read-only role built on SecurityAudit, a ready-made policy from AWS. This is what it means in practice.</p>
+  <div class="fit">
+    <div><h3>We can see</h3><ul>
+      <li>How your account and network are set up</li>
+      <li>Names of users, servers, storage buckets and files</li>
+      <li>Who has access to what, and which logs are on</li></ul></div>
+    <div><h3>We can’t</h3><ul>
+      <li>Open the files in your storage buckets</li>
+      <li>Read passwords saved in AWS Secrets Manager</li>
+      <li>Change, create or delete anything</li></ul></div>
+  </div>
+  <p class="soft note">Sometimes a password has been typed into a setting by mistake. If we come across one, we tell you straight away and leave it out of the report.</p>
+</section>
+
+<section class="band new">
+  <h2>How we protect what you share with us</h2>
+  <ul class="areas plain">
+    <li><h3>Two-step login</h3><p>Our email, code and hosting accounts need a second login step as well as a password.</p></li>
+    <li><h3>Locked, encrypted computer</h3><p>Client work stays on an encrypted computer that locks itself and gets security updates.</p></li>
+    <li><h3>Only what we need</h3><p>We ask for read-only access to one account, for agreed dates. Please don’t email us passwords or access keys.</p></li>
+    <li><h3>Deleted when we’re done</h3><p>We delete scan results and our copy of your report within 90 days of finishing the work.</p></li>
+  </ul>
+</section>
+
+<section class="band how">
+  <div><h2>If something goes wrong</h2><p class="lead">No company can promise it will never have a security incident. This is what we promise to do if we have one.</p></div>
+  <ol class="steps">
+    <li><h3>Contain it</h3><p>We stop the problem spreading and ask you to remove our access.</p></li>
+    <li><h3>Tell you quickly</h3><p>If your information may be affected, we tell you without delay, and within 72 hours of finding out.</p></li>
+    <li><h3>Explain it plainly</h3><p>We say what happened, what was affected and what you should do. We also report it to the authorities when the law requires it.</p></li>
+  </ol>
+</section>
+
+<section class="band new duo top">
+  <div><h2>What we don’t have yet</h2></div>
+  <p class="big">We don’t hold security certifications such as ISO 27001 or SOC 2. If your company requires them from suppliers, we’re not the right choice today.</p>
+</section>
+
+<section class="band next"><div><h2>Found a security problem on our site?</h2><p>Email <a href="mailto:ayodelelewis@outlook.com?subject=Security%20report">ayodelelewis@outlook.com</a> and tell us how to see it. Please don’t open or change other people’s data.</p></div></section>
+</main>
+<footer class="band">
+  <img src="logo.svg" alt="LewisCloud" width="169" height="24">
+  <div><p>LEWISCLOUD INNOVATIONS LIMITED, Nigeria</p>
+  <p class="flinks"><a href="privacy.html">Privacy</a><a href="security.html">Security</a><a href="contact.html">Contact</a></p></div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

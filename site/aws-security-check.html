@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AWS Security Check | LewisCloud</title>
+<meta name="description" content="A read-only check of your AWS account that tells you what to fix now, what needs a decision and what to leave alone.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101114">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a href="index.html" aria-label="LewisCloud home"><img src="logo.svg" alt="LewisCloud" width="183" height="26"></a>
+  <button id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  <nav id="nav" aria-label="Main"><a href="new-to-the-cloud.html">New to the cloud</a><a href="aws-security-check.html" aria-current=page>AWS Security Check</a><a href="services.html">Services</a><a href="security.html">Security</a><a href="questions.html">Questions</a><a href="privacy.html" class=m>Privacy</a><a href="contact.html" class=btn>Contact us</a></nav>
+</header>
+<main id="main" tabindex="-1">
+<section class="band">
+  <h1 class="t">Find the AWS settings that put you at risk</h1>
+  <p class="lead">We check your account and sort what we find into three groups. Here is a small example.</p>
+  <div class="cols">
+    <div class="fix"><h3>Fix now</h3><ul>
+      <li><b>Anyone can read the “invoices” bucket</b><p class="soft">It holds customer invoices and nothing public depends on it. Block public access today.</p></li>
+    </ul></div>
+    <div class="ask"><h3>Needs a decision</h3><ul>
+      <li><b>An access key is 400 days old</b><p class="soft">Your nightly backup still uses it. Replace the key and update the backup together, or backups will stop.</p></li>
+    </ul></div>
+    <div class="ok"><h3>Leave alone</h3><ul>
+      <li><b>The “website-images” bucket is public</b><p class="soft">Your website loads its pictures from here. It is meant to be public and holds nothing private.</p></li>
+    </ul></div>
+  </div>
+  <p class="soft" style="margin-top:28px">This is an example we made up, not a client’s report.</p>
+</section>
+
+<section class="band new">
+  <h2>What we check in your account</h2>
+  <ul class="areas">
+    <li><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="20" cy="28" r="11"/><path d="M31 28h20v9M43 28v7"/></svg><div><h3>Who can get in</h3><p>Users, roles and keys: missing multi-factor login, old keys, and people or apps with more access than they need.</p></div></li>
+    <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M9 15l5 32h28l5-32"/><ellipse cx="28" cy="15" rx="19" ry="6"/></svg><div><h3>What is public</h3><p>Storage buckets, databases and backups that people outside your company can reach.</p></div></li>
+    <li><svg viewBox="0 0 56 56" aria-hidden="true"><rect x="20" y="7" width="16" height="13" rx="3"/><rect x="6" y="37" width="16" height="13" rx="3"/><rect x="34" y="37" width="16" height="13" rx="3"/><path d="M28 20v9M14 37v-8h28v8"/></svg><div><h3>Network rules</h3><p>Ports open to the whole internet, and servers that should only be reachable from inside.</p></div></li>
+    <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M13 7h22l9 9v33H13zM21 24h15M21 32h15M21 40h9"/></svg><div><h3>Activity logs</h3><p>Whether your account records who did what, so you could find out what happened after an incident.</p></div></li>
+  </ul>
+</section>
+
+<section class="band fact">
+  <strong>8<span>minutes</span></strong>
+  <div><p>In November 2025, an attacker found AWS keys in public storage buckets and used them to reach administrator access in eight minutes.</p>
+  <small>Source: <a href="https://www.sysdig.com/blog/ai-assisted-cloud-intrusion-achieves-admin-access-in-8-minutes" rel="noopener">Sysdig’s report on the attack</a>. Public buckets and exposed keys are both part of our check.</small></div>
+</section>
+
+<section class="band how">
+  <div><h2>You stay in control of the access</h2><p class="lead">We never ask for your password or access keys. You create a read-only role for us and delete it when we finish.</p></div>
+  <ol class="steps">
+    <li><h3>Agree the scope in writing</h3><p>We both sign which account we may check and on which dates. Nothing starts before that.</p></li>
+    <li><h3>Give read-only access</h3><p>You create a temporary role protected by an external ID, the method <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_common-scenarios_third-party.html" rel="noopener">AWS recommends for third parties</a>. We send you the steps.</p></li>
+    <li><h3>We check and sort the findings</h3><p>We read your settings. We don’t change them, and we don’t open your customers’ files or records.</p></li>
+    <li><h3>Go through the report together</h3><p>A one-hour call covers each finding, what could break and what to do first.</p></li>
+    <li><h3>Fix, re-test, remove access</h3><p>Once you’ve made the fixes, we test them once more. Then you delete the role.</p></li>
+  </ol>
+</section>
+
+<section class="band next"><h2>Free for our first three pilot companies</h2><a class="btn" href="contact.html">Ask for a pilot place</a></section>
+</main>
+<footer class="band">
+  <img src="logo.svg" alt="LewisCloud" width="169" height="24">
+  <div><p>LEWISCLOUD INNOVATIONS LIMITED, Nigeria</p>
+  <p class="flinks"><a href="privacy.html">Privacy</a><a href="security.html">Security</a><a href="contact.html">Contact</a></p></div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
